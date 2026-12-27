@@ -8,6 +8,12 @@
 >
 > FOMO Firewall analyzes live Binance market conditions, challenges impulsive trades, and only executes after human approval.
 
+![FOMO Firewall · Demo data / risk factors](.github/overview.svg)
+
+**Try this**　Look for DEMO DATA first. Compare the mock PONS and BNB cases, then inspect the factors behind each score. No order is needed.
+
+[Demo walkthrough](DEMO_SCRIPT.md) · [Open app](https://fomo-firewall-pearl.vercel.app/)
+
 ---
 
 ## Problem
